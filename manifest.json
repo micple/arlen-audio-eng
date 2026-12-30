@@ -1,0 +1,1716 @@
+{
+  "format": "mp3",
+  "bitrate": "24 kbps constant",
+  "books": [
+    {
+      "id": "treasure-island",
+      "title": "Treasure Island",
+      "author": "Robert Louis Stevenson",
+      "reader": "Kara Shallenberg",
+      "librivox": "https://librivox.org/treasure-island-by-robert-louis-stevenson-5/",
+      "archive": "treasureisland_ks_1510_librivox",
+      "seconds": 23685.88,
+      "bytes": 71072027,
+      "sections": [
+        {
+          "file": "001.mp3",
+          "title": "Chapter 1: The Old Sea-dog at the Admiral Benbow",
+          "seconds": 743.0,
+          "bytes": 2229434
+        },
+        {
+          "file": "002.mp3",
+          "title": "Chapter 2: Black Dog Appears and Disappears",
+          "seconds": 760.48,
+          "bytes": 2281857
+        },
+        {
+          "file": "003.mp3",
+          "title": "Chapter 3: The Black Spot",
+          "seconds": 728.84,
+          "bytes": 2186936
+        },
+        {
+          "file": "004.mp3",
+          "title": "Chapter 4: The Sea-chest",
+          "seconds": 718.03,
+          "bytes": 2154491
+        },
+        {
+          "file": "005.mp3",
+          "title": "Chapter 5: The Last of the Blind Man",
+          "seconds": 638.9,
+          "bytes": 1917128
+        },
+        {
+          "file": "006.mp3",
+          "title": "Chapter 6: The Captain’s Papers",
+          "seconds": 724.04,
+          "bytes": 2172557
+        },
+        {
+          "file": "007.mp3",
+          "title": "Chapter 7: I Go to Bristol",
+          "seconds": 634.41,
+          "bytes": 1903639
+        },
+        {
+          "file": "008.mp3",
+          "title": "Chapter 8: At the Sign of the Spy-glass",
+          "seconds": 591.73,
+          "bytes": 1775600
+        },
+        {
+          "file": "009.mp3",
+          "title": "Chapter 9: Powder and Arms",
+          "seconds": 583.21,
+          "bytes": 1750039
+        },
+        {
+          "file": "010.mp3",
+          "title": "Chapter 10: The Voyage",
+          "seconds": 653.01,
+          "bytes": 1959434
+        },
+        {
+          "file": "011.mp3",
+          "title": "Chapter 11: What I Heard in the Apple Barrel",
+          "seconds": 689.06,
+          "bytes": 2067603
+        },
+        {
+          "file": "012.mp3",
+          "title": "Chapter 12: Council of War",
+          "seconds": 607.32,
+          "bytes": 1822373
+        },
+        {
+          "file": "013.mp3",
+          "title": "Chapter 13: How My Shore Adventure Began",
+          "seconds": 611.24,
+          "bytes": 1834142
+        },
+        {
+          "file": "014.mp3",
+          "title": "Chapter 14: The First Blow",
+          "seconds": 661.81,
+          "bytes": 1985848
+        },
+        {
+          "file": "015.mp3",
+          "title": "Chapter 15: The Man of the Island",
+          "seconds": 796.5,
+          "bytes": 2389917
+        },
+        {
+          "file": "016.mp3",
+          "title": "Chapter 16: How the Ship Was Abandoned",
+          "seconds": 581.04,
+          "bytes": 1743548
+        },
+        {
+          "file": "017.mp3",
+          "title": "Chapter 17: The Jolly-boat’s Last Trip",
+          "seconds": 498.65,
+          "bytes": 1496418
+        },
+        {
+          "file": "018.mp3",
+          "title": "Chapter 18: End of the First Day’s Fighting",
+          "seconds": 535.64,
+          "bytes": 1607396
+        },
+        {
+          "file": "019.mp3",
+          "title": "Chapter 19: The Garrison in the Stockade",
+          "seconds": 747.47,
+          "bytes": 2242828
+        },
+        {
+          "file": "020.mp3",
+          "title": "Chapter 20: Silver’s Embassy",
+          "seconds": 694.0,
+          "bytes": 2082429
+        },
+        {
+          "file": "021.mp3",
+          "title": "Chapter 21: The Attack",
+          "seconds": 724.17,
+          "bytes": 2172906
+        },
+        {
+          "file": "022.mp3",
+          "title": "Chapter 22: How My Sea Adventure Began",
+          "seconds": 730.33,
+          "bytes": 2191417
+        },
+        {
+          "file": "023.mp3",
+          "title": "Chapter 23: The Ebb-tide Runs",
+          "seconds": 586.97,
+          "bytes": 1761328
+        },
+        {
+          "file": "024.mp3",
+          "title": "Chapter 24: The Cruise of the Coracle",
+          "seconds": 712.78,
+          "bytes": 2138753
+        },
+        {
+          "file": "025.mp3",
+          "title": "Chapter 25: I Strike the Jolly Roger",
+          "seconds": 624.98,
+          "bytes": 1875360
+        },
+        {
+          "file": "026.mp3",
+          "title": "Chapter 26: Israel Hands",
+          "seconds": 1007.26,
+          "bytes": 3022175
+        },
+        {
+          "file": "027.mp3",
+          "title": "Chapter 27: “Pieces of Eight”",
+          "seconds": 765.02,
+          "bytes": 2295512
+        },
+        {
+          "file": "028.mp3",
+          "title": "Chapter 28: In the Enemy’s Camp",
+          "seconds": 941.87,
+          "bytes": 2826063
+        },
+        {
+          "file": "029.mp3",
+          "title": "Chapter 29: The Black Spot Again",
+          "seconds": 750.47,
+          "bytes": 2251832
+        },
+        {
+          "file": "030.mp3",
+          "title": "Chapter 30: On Parole",
+          "seconds": 773.88,
+          "bytes": 2322039
+        },
+        {
+          "file": "031.mp3",
+          "title": "Chapter 31: The Treasure-hunt: Flint’s Pointer",
+          "seconds": 796.37,
+          "bytes": 2389587
+        },
+        {
+          "file": "032.mp3",
+          "title": "Chapter 32: The Treasure-hunt: The Voice Among the Trees",
+          "seconds": 709.07,
+          "bytes": 2127644
+        },
+        {
+          "file": "033.mp3",
+          "title": "Chapter 33: The Fall of a Chieftain",
+          "seconds": 707.66,
+          "bytes": 2123391
+        },
+        {
+          "file": "034.mp3",
+          "title": "Chapter 34: And Last",
+          "seconds": 656.67,
+          "bytes": 1970403
+        }
+      ]
+    },
+    {
+      "id": "pride-and-prejudice",
+      "title": "Pride and Prejudice",
+      "author": "Jane Austen",
+      "reader": "Karen Savage",
+      "librivox": "https://librivox.org/pride-and-prejudice-by-jane-austen-2/",
+      "archive": "pride_prejudice_krs_librivox",
+      "seconds": 38764.9,
+      "bytes": 116323166,
+      "sections": [
+        {
+          "file": "001.mp3",
+          "title": "Chapter 1",
+          "seconds": 284.19,
+          "bytes": 853030
+        },
+        {
+          "file": "002.mp3",
+          "title": "Chapter 2",
+          "seconds": 263.32,
+          "bytes": 790414
+        },
+        {
+          "file": "003.mp3",
+          "title": "Chapter 3",
+          "seconds": 531.07,
+          "bytes": 1593679
+        },
+        {
+          "file": "004.mp3",
+          "title": "Chapter 4",
+          "seconds": 346.02,
+          "bytes": 1038525
+        },
+        {
+          "file": "005.mp3",
+          "title": "Chapter 5",
+          "seconds": 314.44,
+          "bytes": 943779
+        },
+        {
+          "file": "006.mp3",
+          "title": "Chapter 6",
+          "seconds": 740.65,
+          "bytes": 2222421
+        },
+        {
+          "file": "007.mp3",
+          "title": "Chapter 7",
+          "seconds": 611.82,
+          "bytes": 1835913
+        },
+        {
+          "file": "008.mp3",
+          "title": "Chapter 8",
+          "seconds": 609.86,
+          "bytes": 1830035
+        },
+        {
+          "file": "009.mp3",
+          "title": "Chapter 9",
+          "seconds": 563.65,
+          "bytes": 1691403
+        },
+        {
+          "file": "010.mp3",
+          "title": "Chapter 10",
+          "seconds": 708.81,
+          "bytes": 2126893
+        },
+        {
+          "file": "011.mp3",
+          "title": "Chapter 11",
+          "seconds": 524.65,
+          "bytes": 1574403
+        },
+        {
+          "file": "012.mp3",
+          "title": "Chapter 12",
+          "seconds": 228.99,
+          "bytes": 687441
+        },
+        {
+          "file": "013.mp3",
+          "title": "Chapter 13",
+          "seconds": 522.32,
+          "bytes": 1567428
+        },
+        {
+          "file": "014.mp3",
+          "title": "Chapter 14",
+          "seconds": 409.81,
+          "bytes": 1229900
+        },
+        {
+          "file": "015.mp3",
+          "title": "Chapter 15",
+          "seconds": 541.73,
+          "bytes": 1625655
+        },
+        {
+          "file": "016.mp3",
+          "title": "Chapter 16",
+          "seconds": 1078.02,
+          "bytes": 3234537
+        },
+        {
+          "file": "017.mp3",
+          "title": "Chapter 17",
+          "seconds": 417.23,
+          "bytes": 1252156
+        },
+        {
+          "file": "018.mp3",
+          "title": "Chapter 18",
+          "seconds": 1634.64,
+          "bytes": 4904388
+        },
+        {
+          "file": "019.mp3",
+          "title": "Chapter 19",
+          "seconds": 684.65,
+          "bytes": 2054403
+        },
+        {
+          "file": "020.mp3",
+          "title": "Chapter 20",
+          "seconds": 559.23,
+          "bytes": 1678161
+        },
+        {
+          "file": "021.mp3",
+          "title": "Chapter 21",
+          "seconds": 637.36,
+          "bytes": 1912558
+        },
+        {
+          "file": "022.mp3",
+          "title": "Chapter 22",
+          "seconds": 565.61,
+          "bytes": 1697283
+        },
+        {
+          "file": "023.mp3",
+          "title": "Chapter 23",
+          "seconds": 505.94,
+          "bytes": 1518292
+        },
+        {
+          "file": "024.mp3",
+          "title": "Chapter 24",
+          "seconds": 609.02,
+          "bytes": 1827530
+        },
+        {
+          "file": "025.mp3",
+          "title": "Chapter 25",
+          "seconds": 469.89,
+          "bytes": 1410145
+        },
+        {
+          "file": "026.mp3",
+          "title": "Chapter 26",
+          "seconds": 721.4,
+          "bytes": 2164666
+        },
+        {
+          "file": "027.mp3",
+          "title": "Chapter 27",
+          "seconds": 404.27,
+          "bytes": 1213286
+        },
+        {
+          "file": "028.mp3",
+          "title": "Chapter 28",
+          "seconds": 472.61,
+          "bytes": 1418295
+        },
+        {
+          "file": "029.mp3",
+          "title": "Chapter 29",
+          "seconds": 805.07,
+          "bytes": 2415676
+        },
+        {
+          "file": "030.mp3",
+          "title": "Chapter 30",
+          "seconds": 379.9,
+          "bytes": 1140170
+        },
+        {
+          "file": "031.mp3",
+          "title": "Chapter 31",
+          "seconds": 496.35,
+          "bytes": 1489531
+        },
+        {
+          "file": "032.mp3",
+          "title": "Chapter 32",
+          "seconds": 487.32,
+          "bytes": 1462416
+        },
+        {
+          "file": "033.mp3",
+          "title": "Chapter 33",
+          "seconds": 570.99,
+          "bytes": 1713427
+        },
+        {
+          "file": "034.mp3",
+          "title": "Chapter 34",
+          "seconds": 682.4,
+          "bytes": 2047663
+        },
+        {
+          "file": "035.mp3",
+          "title": "Chapter 35",
+          "seconds": 961.36,
+          "bytes": 2884548
+        },
+        {
+          "file": "036.mp3",
+          "title": "Chapter 36",
+          "seconds": 669.1,
+          "bytes": 2007774
+        },
+        {
+          "file": "037.mp3",
+          "title": "Chapter 37",
+          "seconds": 502.57,
+          "bytes": 1508183
+        },
+        {
+          "file": "038.mp3",
+          "title": "Chapter 38",
+          "seconds": 393.69,
+          "bytes": 1181548
+        },
+        {
+          "file": "039.mp3",
+          "title": "Chapter 39",
+          "seconds": 473.86,
+          "bytes": 1422057
+        },
+        {
+          "file": "040.mp3",
+          "title": "Chapter 40",
+          "seconds": 540.95,
+          "bytes": 1623304
+        },
+        {
+          "file": "041.mp3",
+          "title": "Chapter 41",
+          "seconds": 747.44,
+          "bytes": 2242798
+        },
+        {
+          "file": "042.mp3",
+          "title": "Chapter 42",
+          "seconds": 596.69,
+          "bytes": 1790540
+        },
+        {
+          "file": "043.mp3",
+          "title": "Chapter 43",
+          "seconds": 1497.94,
+          "bytes": 4494292
+        },
+        {
+          "file": "044.mp3",
+          "title": "Chapter 44",
+          "seconds": 725.95,
+          "bytes": 2178302
+        },
+        {
+          "file": "045.mp3",
+          "title": "Chapter 45",
+          "seconds": 549.28,
+          "bytes": 1648303
+        },
+        {
+          "file": "046.mp3",
+          "title": "Chapter 46",
+          "seconds": 958.98,
+          "bytes": 2877417
+        },
+        {
+          "file": "047.mp3",
+          "title": "Chapter 47",
+          "seconds": 1227.65,
+          "bytes": 3683425
+        },
+        {
+          "file": "048.mp3",
+          "title": "Chapter 48",
+          "seconds": 749.48,
+          "bytes": 2248911
+        },
+        {
+          "file": "049.mp3",
+          "title": "Chapter 49",
+          "seconds": 683.52,
+          "bytes": 2051033
+        },
+        {
+          "file": "050.mp3",
+          "title": "Chapter 50",
+          "seconds": 661.32,
+          "bytes": 1984421
+        },
+        {
+          "file": "051.mp3",
+          "title": "Chapter 51",
+          "seconds": 608.86,
+          "bytes": 1827059
+        },
+        {
+          "file": "052.mp3",
+          "title": "Chapter 52",
+          "seconds": 913.06,
+          "bytes": 2739647
+        },
+        {
+          "file": "053.mp3",
+          "title": "Chapter 53",
+          "seconds": 895.48,
+          "bytes": 2686906
+        },
+        {
+          "file": "054.mp3",
+          "title": "Chapter 54",
+          "seconds": 490.53,
+          "bytes": 1472055
+        },
+        {
+          "file": "055.mp3",
+          "title": "Chapter 55",
+          "seconds": 699.69,
+          "bytes": 2099543
+        },
+        {
+          "file": "056.mp3",
+          "title": "Chapter 56",
+          "seconds": 883.86,
+          "bytes": 2652032
+        },
+        {
+          "file": "057.mp3",
+          "title": "Chapter 57",
+          "seconds": 551.19,
+          "bytes": 1654024
+        },
+        {
+          "file": "058.mp3",
+          "title": "Chapter 58",
+          "seconds": 761.52,
+          "bytes": 2285038
+        },
+        {
+          "file": "059.mp3",
+          "title": "Chapter 59",
+          "seconds": 768.73,
+          "bytes": 2306668
+        },
+        {
+          "file": "060.mp3",
+          "title": "Chapter 60",
+          "seconds": 476.11,
+          "bytes": 1428796
+        },
+        {
+          "file": "061.mp3",
+          "title": "Chapter 61",
+          "seconds": 392.86,
+          "bytes": 1179040
+        }
+      ]
+    },
+    {
+      "id": "hound-of-the-baskervilles",
+      "title": "The Hound of the Baskervilles",
+      "author": "Arthur Conan Doyle",
+      "reader": "Laurie Anne Walden",
+      "librivox": "https://librivox.org/the-hound-of-the-baskervilles-by-arthur-conan-doyle/",
+      "archive": "hound_baskervilles_librivox",
+      "seconds": 21183.81,
+      "bytes": 63557719,
+      "sections": [
+        {
+          "file": "001.mp3",
+          "title": "Chapter 1: Mr. Sherlock Holmes",
+          "seconds": 877.17,
+          "bytes": 2631911
+        },
+        {
+          "file": "002.mp3",
+          "title": "Chapter 2: The Curse of the Baskervilles",
+          "seconds": 1335.2,
+          "bytes": 4006014
+        },
+        {
+          "file": "003.mp3",
+          "title": "Chapter 3: The Problem",
+          "seconds": 1040.67,
+          "bytes": 3122404
+        },
+        {
+          "file": "004.mp3",
+          "title": "Chapter 4: Sir Henry Baskerville",
+          "seconds": 1431.27,
+          "bytes": 4294241
+        },
+        {
+          "file": "005.mp3",
+          "title": "Chapter 5: Three Broken Threads",
+          "seconds": 1248.44,
+          "bytes": 3745747
+        },
+        {
+          "file": "006.mp3",
+          "title": "Chapter 6: Baskerville Hall",
+          "seconds": 1276.5,
+          "bytes": 3829910
+        },
+        {
+          "file": "007.mp3",
+          "title": "Chapter 7: The Stapletons of Merripit House",
+          "seconds": 1833.09,
+          "bytes": 5499699
+        },
+        {
+          "file": "008.mp3",
+          "title": "Chapter 8: First Report of Dr. Watson",
+          "seconds": 1000.72,
+          "bytes": 3002596
+        },
+        {
+          "file": "009.mp3",
+          "title": "Chapter 9: Second Report of Dr. Watson",
+          "seconds": 2389.94,
+          "bytes": 7170250
+        },
+        {
+          "file": "010.mp3",
+          "title": "Chapter 10: Extract from the Diary of Dr. Watson",
+          "seconds": 1328.07,
+          "bytes": 3984629
+        },
+        {
+          "file": "011.mp3",
+          "title": "Chapter 11: The Man on the Tor",
+          "seconds": 1642.94,
+          "bytes": 4929251
+        },
+        {
+          "file": "012.mp3",
+          "title": "Chapter 12: Death on the Moor",
+          "seconds": 1495.9,
+          "bytes": 4488120
+        },
+        {
+          "file": "013.mp3",
+          "title": "Chapter 13: Fixing the Nets",
+          "seconds": 1418.58,
+          "bytes": 4256151
+        },
+        {
+          "file": "014.mp3",
+          "title": "Chapter 14: The Hound of the Baskervilles",
+          "seconds": 1472.26,
+          "bytes": 4417210
+        },
+        {
+          "file": "015.mp3",
+          "title": "Chapter 15: A Retrospection",
+          "seconds": 1393.06,
+          "bytes": 4179586
+        }
+      ]
+    },
+    {
+      "id": "frankenstein",
+      "title": "Frankenstein",
+      "author": "Mary Shelley",
+      "reader": "Cori Samuel",
+      "librivox": "https://librivox.org/frankenstein-or-the-modern-prometheus-1818-by-mary-wollstonecraft-shelley/",
+      "archive": "frankenstein_cs_librivox",
+      "seconds": 28835.58,
+      "bytes": 86518491,
+      "sections": [
+        {
+          "file": "001.mp3",
+          "title": "Dedication and Preface",
+          "seconds": 276.71,
+          "bytes": 830551
+        },
+        {
+          "file": "002.mp3",
+          "title": "Letter 1",
+          "seconds": 472.29,
+          "bytes": 1417273
+        },
+        {
+          "file": "003.mp3",
+          "title": "Letter 2",
+          "seconds": 410.17,
+          "bytes": 1230916
+        },
+        {
+          "file": "004.mp3",
+          "title": "Letter 3",
+          "seconds": 110.05,
+          "bytes": 330553
+        },
+        {
+          "file": "005.mp3",
+          "title": "Letter 4",
+          "seconds": 885.71,
+          "bytes": 2657515
+        },
+        {
+          "file": "006.mp3",
+          "title": "Volume 1, Chapter 1",
+          "seconds": 1201.42,
+          "bytes": 3604674
+        },
+        {
+          "file": "007.mp3",
+          "title": "Volume 1, Chapter 2",
+          "seconds": 917.39,
+          "bytes": 2752586
+        },
+        {
+          "file": "008.mp3",
+          "title": "Volume 1, Chapter 3",
+          "seconds": 1044.77,
+          "bytes": 3134705
+        },
+        {
+          "file": "009.mp3",
+          "title": "Volume 1, Chapter 4",
+          "seconds": 940.93,
+          "bytes": 2823195
+        },
+        {
+          "file": "010.mp3",
+          "title": "Volume 1, Chapter 5",
+          "seconds": 1051.11,
+          "bytes": 3153749
+        },
+        {
+          "file": "011.mp3",
+          "title": "Volume 1, Chapter 6",
+          "seconds": 1499.82,
+          "bytes": 4499865
+        },
+        {
+          "file": "012.mp3",
+          "title": "Volume 1, Chapter 7",
+          "seconds": 1190.27,
+          "bytes": 3571212
+        },
+        {
+          "file": "013.mp3",
+          "title": "Volume 2, Chapter 1",
+          "seconds": 823.56,
+          "bytes": 2471091
+        },
+        {
+          "file": "014.mp3",
+          "title": "Volume 2, Chapter 2",
+          "seconds": 897.54,
+          "bytes": 2693028
+        },
+        {
+          "file": "015.mp3",
+          "title": "Volume 2, Chapter 3",
+          "seconds": 1105.11,
+          "bytes": 3315734
+        },
+        {
+          "file": "016.mp3",
+          "title": "Volume 2, Chapter 4",
+          "seconds": 836.13,
+          "bytes": 2508786
+        },
+        {
+          "file": "017.mp3",
+          "title": "Volume 2, Chapter 5",
+          "seconds": 854.6,
+          "bytes": 2564192
+        },
+        {
+          "file": "018.mp3",
+          "title": "Volume 2, Chapter 6",
+          "seconds": 697.63,
+          "bytes": 2093282
+        },
+        {
+          "file": "019.mp3",
+          "title": "Volume 2, Chapter 7",
+          "seconds": 1232.33,
+          "bytes": 3697383
+        },
+        {
+          "file": "020.mp3",
+          "title": "Volume 2, Chapter 8",
+          "seconds": 1197.92,
+          "bytes": 3594174
+        },
+        {
+          "file": "021.mp3",
+          "title": "Volume 2, Chapter 9",
+          "seconds": 778.29,
+          "bytes": 2335281
+        },
+        {
+          "file": "022.mp3",
+          "title": "Volume 3, Chapter 1",
+          "seconds": 1084.13,
+          "bytes": 3252805
+        },
+        {
+          "file": "023.mp3",
+          "title": "Volume 3, Chapter 2",
+          "seconds": 963.66,
+          "bytes": 2891375
+        },
+        {
+          "file": "024.mp3",
+          "title": "Volume 3, Chapter 3",
+          "seconds": 1365.03,
+          "bytes": 4095490
+        },
+        {
+          "file": "025.mp3",
+          "title": "Volume 3, Chapter 4",
+          "seconds": 1402.93,
+          "bytes": 4209201
+        },
+        {
+          "file": "026.mp3",
+          "title": "Volume 3, Chapter 5",
+          "seconds": 1277.49,
+          "bytes": 3832881
+        },
+        {
+          "file": "027.mp3",
+          "title": "Volume 3, Chapter 6",
+          "seconds": 989.73,
+          "bytes": 2969586
+        },
+        {
+          "file": "028.mp3",
+          "title": "Volume 3, Chapter 7",
+          "seconds": 1198.13,
+          "bytes": 3594801
+        },
+        {
+          "file": "029.mp3",
+          "title": "Volume 3: Walton, in Continuation",
+          "seconds": 2130.73,
+          "bytes": 6392607
+        }
+      ]
+    },
+    {
+      "id": "the-time-machine",
+      "title": "The Time Machine",
+      "author": "H. G. Wells",
+      "reader": "Mark Nelson",
+      "librivox": "https://librivox.org/the-time-machine-v3-by-h-g-wells/",
+      "archive": "timemachine_sjm_librivox",
+      "seconds": 13186.05,
+      "bytes": 39562911,
+      "sections": [
+        {
+          "file": "001.mp3",
+          "title": "Chapter 1",
+          "seconds": 1280.34,
+          "bytes": 3841412
+        },
+        {
+          "file": "002.mp3",
+          "title": "Chapter 2",
+          "seconds": 828.81,
+          "bytes": 2486832
+        },
+        {
+          "file": "003.mp3",
+          "title": "Chapter 3",
+          "seconds": 893.57,
+          "bytes": 2681105
+        },
+        {
+          "file": "004.mp3",
+          "title": "Chapter 4",
+          "seconds": 1549.32,
+          "bytes": 4648360
+        },
+        {
+          "file": "005.mp3",
+          "title": "Chapter 5",
+          "seconds": 2556.13,
+          "bytes": 7668794
+        },
+        {
+          "file": "006.mp3",
+          "title": "Chapter 6",
+          "seconds": 860.53,
+          "bytes": 2581970
+        },
+        {
+          "file": "007.mp3",
+          "title": "Chapter 7",
+          "seconds": 1009.87,
+          "bytes": 3029996
+        },
+        {
+          "file": "008.mp3",
+          "title": "Chapter 8",
+          "seconds": 1014.33,
+          "bytes": 3043397
+        },
+        {
+          "file": "009.mp3",
+          "title": "Chapter 9",
+          "seconds": 1015.07,
+          "bytes": 3045591
+        },
+        {
+          "file": "010.mp3",
+          "title": "Chapter 10",
+          "seconds": 465.21,
+          "bytes": 1396039
+        },
+        {
+          "file": "011.mp3",
+          "title": "Chapter 11",
+          "seconds": 813.71,
+          "bytes": 2441538
+        },
+        {
+          "file": "012.mp3",
+          "title": "Chapter 12",
+          "seconds": 899.16,
+          "bytes": 2697877
+        }
+      ]
+    },
+    {
+      "id": "alice-in-wonderland",
+      "title": "Alice’s Adventures in Wonderland",
+      "author": "Lewis Carroll",
+      "reader": "Peter Yearsley",
+      "librivox": "https://librivox.org/alices-adventures-in-wonderland-by-lewis-carroll-3/",
+      "archive": "alice_wonderland_0711_librivox",
+      "seconds": 9758.42,
+      "bytes": 29280333,
+      "sections": [
+        {
+          "file": "001.mp3",
+          "title": "Chapter 1: Down the Rabbit-Hole",
+          "seconds": 786.96,
+          "bytes": 2361310
+        },
+        {
+          "file": "002.mp3",
+          "title": "Chapter 2: The Pool of Tears",
+          "seconds": 755.02,
+          "bytes": 2265463
+        },
+        {
+          "file": "003.mp3",
+          "title": "Chapter 3: A Caucus-Race and a Long Tale",
+          "seconds": 619.76,
+          "bytes": 1859689
+        },
+        {
+          "file": "004.mp3",
+          "title": "Chapter 4: The Rabbit Sends in a Little Bill",
+          "seconds": 873.72,
+          "bytes": 2621581
+        },
+        {
+          "file": "005.mp3",
+          "title": "Chapter 5: Advice from a Caterpillar",
+          "seconds": 787.83,
+          "bytes": 2363901
+        },
+        {
+          "file": "006.mp3",
+          "title": "Chapter 6: Pig and Pepper",
+          "seconds": 949.63,
+          "bytes": 2849297
+        },
+        {
+          "file": "007.mp3",
+          "title": "Chapter 7: A Mad Tea-Party",
+          "seconds": 851.7,
+          "bytes": 2555499
+        },
+        {
+          "file": "008.mp3",
+          "title": "Chapter 8: The Queen’s Croquet-Ground",
+          "seconds": 857.65,
+          "bytes": 2573418
+        },
+        {
+          "file": "009.mp3",
+          "title": "Chapter 9: The Mock Turtle’s Story",
+          "seconds": 861.99,
+          "bytes": 2586421
+        },
+        {
+          "file": "010.mp3",
+          "title": "Chapter 10: The Lobster Quadrille",
+          "seconds": 910.42,
+          "bytes": 2731677
+        },
+        {
+          "file": "011.mp3",
+          "title": "Chapter 11: Who Stole the Tarts?",
+          "seconds": 701.78,
+          "bytes": 2105756
+        },
+        {
+          "file": "012.mp3",
+          "title": "Chapter 12: Alice’s Evidence",
+          "seconds": 801.96,
+          "bytes": 2406321
+        }
+      ]
+    },
+    {
+      "id": "the-wind-in-the-willows",
+      "title": "The Wind in the Willows",
+      "author": "Kenneth Grahame",
+      "reader": "Adrian Praetzellis",
+      "librivox": "https://librivox.org/the-wind-in-the-willows-by-kenneth-grahame-solo/",
+      "archive": "wind_willows_ap_librivox",
+      "seconds": 24926.96,
+      "bytes": 74785988,
+      "sections": [
+        {
+          "file": "001.mp3",
+          "title": "Chapter 1: The River Bank",
+          "seconds": 1770.53,
+          "bytes": 5311991
+        },
+        {
+          "file": "002.mp3",
+          "title": "Chapter 2: The Open Road",
+          "seconds": 1888.39,
+          "bytes": 5665583
+        },
+        {
+          "file": "003.mp3",
+          "title": "Chapter 3: The Wild Wood",
+          "seconds": 1877.47,
+          "bytes": 5632826
+        },
+        {
+          "file": "004.mp3",
+          "title": "Chapter 4: Mr. Badger",
+          "seconds": 2019.66,
+          "bytes": 6059376
+        },
+        {
+          "file": "005.mp3",
+          "title": "Chapter 5: Dulce Domum",
+          "seconds": 2303.71,
+          "bytes": 6911544
+        },
+        {
+          "file": "006.mp3",
+          "title": "Chapter 6: Mr. Toad",
+          "seconds": 2010.07,
+          "bytes": 6030613
+        },
+        {
+          "file": "007.mp3",
+          "title": "Chapter 7: The Piper at the Gates of Dawn",
+          "seconds": 1688.89,
+          "bytes": 5067109
+        },
+        {
+          "file": "008.mp3",
+          "title": "Chapter 8: Toad’s Adventures",
+          "seconds": 2032.4,
+          "bytes": 6097658
+        },
+        {
+          "file": "009.mp3",
+          "title": "Chapter 9: Wayfarers All",
+          "seconds": 2382.34,
+          "bytes": 7147432
+        },
+        {
+          "file": "010.mp3",
+          "title": "Chapter 10: The Further Adventures of Toad",
+          "seconds": 2472.88,
+          "bytes": 7419072
+        },
+        {
+          "file": "011.mp3",
+          "title": "Chapter 11: “Like Summer Tempests Came His Tears”",
+          "seconds": 2466.53,
+          "bytes": 7400087
+        },
+        {
+          "file": "012.mp3",
+          "title": "Chapter 12: The Return of Ulysses",
+          "seconds": 2014.09,
+          "bytes": 6042697
+        }
+      ]
+    },
+    {
+      "id": "around-the-world-in-eighty-days",
+      "title": "Around the World in Eighty Days",
+      "author": "Jules Verne",
+      "reader": "Mark F. Smith",
+      "librivox": "https://librivox.org/around-the-world-in-80-days-by-jules-verne-2/",
+      "archive": "around_world_80_days_mfs_librivox",
+      "seconds": 27391.71,
+      "bytes": 82193033,
+      "sections": [
+        {
+          "file": "001.mp3",
+          "title": "Chapter 1: In Which Phileas Fogg and Passepartout Accept Each Other, the One as Master, the Other as Man",
+          "seconds": 669.57,
+          "bytes": 2009200
+        },
+        {
+          "file": "002.mp3",
+          "title": "Chapter 2: In Which Passepartout Is Convinced That He Has at Last Found His Ideal",
+          "seconds": 526.0,
+          "bytes": 1578470
+        },
+        {
+          "file": "003.mp3",
+          "title": "Chapter 3: In Which a Conversation Takes Place Which Seems Likely to Cost Phileas Fogg Dear",
+          "seconds": 918.47,
+          "bytes": 2755871
+        },
+        {
+          "file": "004.mp3",
+          "title": "Chapter 4: In Which Phileas Fogg Astounds Passepartout, His Servant",
+          "seconds": 470.31,
+          "bytes": 1411377
+        },
+        {
+          "file": "005.mp3",
+          "title": "Chapter 5: In Which a New Species of Funds, Unknown to the Moneyed Men, Appears on ’Change",
+          "seconds": 433.68,
+          "bytes": 1301622
+        },
+        {
+          "file": "006.mp3",
+          "title": "Chapter 6: In Which Fix, the Detective, Betrays a Very Natural Impatience",
+          "seconds": 572.16,
+          "bytes": 1716937
+        },
+        {
+          "file": "007.mp3",
+          "title": "Chapter 7: Which Once More Demonstrates the Uselessness of Passports as Aids to Detectives",
+          "seconds": 372.58,
+          "bytes": 1118227
+        },
+        {
+          "file": "008.mp3",
+          "title": "Chapter 8: In Which Passepartout Talks Rather More, Perhaps, Than Is Prudent",
+          "seconds": 506.96,
+          "bytes": 1521335
+        },
+        {
+          "file": "009.mp3",
+          "title": "Chapter 9: In Which the Red Sea and the Indian Ocean Prove Propitious to the Designs of Phileas Fogg",
+          "seconds": 701.18,
+          "bytes": 2104020
+        },
+        {
+          "file": "010.mp3",
+          "title": "Chapter 10: In Which Passepartout Is Only Too Glad to Get Off with the Loss of His Shoes",
+          "seconds": 710.19,
+          "bytes": 2131046
+        },
+        {
+          "file": "011.mp3",
+          "title": "Chapter 11: In Which Phileas Fogg Secures a Curious Means of Conveyance at a Fabulous Price",
+          "seconds": 1137.58,
+          "bytes": 3413217
+        },
+        {
+          "file": "012.mp3",
+          "title": "Chapter 12: In Which Phileas Fogg and His Companions Venture Across the Indian Forests, and What Ensued",
+          "seconds": 920.45,
+          "bytes": 2761840
+        },
+        {
+          "file": "013.mp3",
+          "title": "Chapter 13: In Which Passepartout Receives a New Proof That Fortune Favors the Brave",
+          "seconds": 846.47,
+          "bytes": 2539884
+        },
+        {
+          "file": "014.mp3",
+          "title": "Chapter 14: In Which Phileas Fogg Descends the Whole Length of the Beautiful Valley of the Ganges Without Ever Thinking of Seeing It",
+          "seconds": 834.64,
+          "bytes": 2504432
+        },
+        {
+          "file": "015.mp3",
+          "title": "Chapter 15: In Which the Bag of Banknotes Disgorges Some Thousands of Pounds More",
+          "seconds": 811.62,
+          "bytes": 2435339
+        },
+        {
+          "file": "016.mp3",
+          "title": "Chapter 16: In Which Fix Does Not Seem to Understand in the Least What Is Said to Him",
+          "seconds": 692.74,
+          "bytes": 2078694
+        },
+        {
+          "file": "017.mp3",
+          "title": "Chapter 17: Showing What Happened on the Voyage from Singapore to Hong Kong",
+          "seconds": 760.66,
+          "bytes": 2282439
+        },
+        {
+          "file": "018.mp3",
+          "title": "Chapter 18: In Which Phileas Fogg, Passepartout, and Fix Go Each About His Business",
+          "seconds": 568.63,
+          "bytes": 1706368
+        },
+        {
+          "file": "019.mp3",
+          "title": "Chapter 19: In Which Passepartout Takes a Too Great Interest in His Master, and What Comes of It",
+          "seconds": 906.66,
+          "bytes": 2720455
+        },
+        {
+          "file": "020.mp3",
+          "title": "Chapter 20: In Which Fix Comes Face to Face with Phileas Fogg",
+          "seconds": 762.8,
+          "bytes": 2288851
+        },
+        {
+          "file": "021.mp3",
+          "title": "Chapter 21: In Which the Master of the “Tankadere” Runs Great Risk of Losing a Reward of Two Hundred Pounds",
+          "seconds": 1046.23,
+          "bytes": 3139292
+        },
+        {
+          "file": "022.mp3",
+          "title": "Chapter 22: In Which Passepartout Finds Out That, Even at the Antipodes, It Is Convenient to Have Some Money in One’s Pocket",
+          "seconds": 892.19,
+          "bytes": 2677194
+        },
+        {
+          "file": "023.mp3",
+          "title": "Chapter 23: In Which Passepartout’s Nose Becomes Outrageously Long",
+          "seconds": 833.99,
+          "bytes": 2502476
+        },
+        {
+          "file": "024.mp3",
+          "title": "Chapter 24: During Which Mr. Fogg and Party Cross the Pacific Ocean",
+          "seconds": 837.64,
+          "bytes": 2513379
+        },
+        {
+          "file": "025.mp3",
+          "title": "Chapter 25: In Which a Slight Glimpse Is Had of San Francisco",
+          "seconds": 875.23,
+          "bytes": 2626144
+        },
+        {
+          "file": "026.mp3",
+          "title": "Chapter 26: In Which Phileas Fogg and Party Travel by the Pacific Railroad",
+          "seconds": 697.16,
+          "bytes": 2091927
+        },
+        {
+          "file": "027.mp3",
+          "title": "Chapter 27: In Which Passepartout Undergoes, at a Speed of Twenty Miles an Hour, a Course of Mormon History",
+          "seconds": 829.44,
+          "bytes": 2488812
+        },
+        {
+          "file": "028.mp3",
+          "title": "Chapter 28: In Which Passepartout Does Not Succeed in Making Anybody Listen to Reason",
+          "seconds": 1031.05,
+          "bytes": 3093629
+        },
+        {
+          "file": "029.mp3",
+          "title": "Chapter 29: In Which Certain Incidents Are Narrated Which Are Only to Be Met with on American Railroads",
+          "seconds": 898.85,
+          "bytes": 2697030
+        },
+        {
+          "file": "030.mp3",
+          "title": "Chapter 30: In Which Phileas Fogg Simply Does His Duty",
+          "seconds": 904.83,
+          "bytes": 2714927
+        },
+        {
+          "file": "031.mp3",
+          "title": "Chapter 31: In Which Fix, the Detective, Considerably Furthers the Interests of Phileas Fogg",
+          "seconds": 756.06,
+          "bytes": 2268663
+        },
+        {
+          "file": "032.mp3",
+          "title": "Chapter 32: In Which Phileas Fogg Engages in a Direct Struggle with Bad Fortune",
+          "seconds": 486.95,
+          "bytes": 1461310
+        },
+        {
+          "file": "033.mp3",
+          "title": "Chapter 33: In Which Phileas Fogg Shows Himself Equal to the Occasion",
+          "seconds": 1055.5,
+          "bytes": 3166965
+        },
+        {
+          "file": "034.mp3",
+          "title": "Chapter 34: In Which Phileas Fogg at Last Reaches London",
+          "seconds": 440.87,
+          "bytes": 1323047
+        },
+        {
+          "file": "035.mp3",
+          "title": "Chapter 35: In Which Phileas Fogg Does Not Have to Repeat His Orders to Passepartout Twice",
+          "seconds": 718.08,
+          "bytes": 2154715
+        },
+        {
+          "file": "036.mp3",
+          "title": "Chapter 36: In Which Phileas Fogg’s Name Is Once More at a Premium on ’Change",
+          "seconds": 493.69,
+          "bytes": 1481606
+        },
+        {
+          "file": "037.mp3",
+          "title": "Chapter 37: In Which It Is Shown That Phileas Fogg Gained Nothing by His Tour Around the World, Unless It Were Happiness",
+          "seconds": 470.6,
+          "bytes": 1412293
+        }
+      ]
+    },
+    {
+      "id": "the-war-of-the-worlds",
+      "title": "The War of the Worlds",
+      "author": "H. G. Wells",
+      "reader": "Rebecca Dittman",
+      "librivox": "https://librivox.org/war-of-the-worlds-solo-by-h-g-wells/",
+      "archive": "war_worlds_solo_librivox",
+      "seconds": 23746.35,
+      "bytes": 71251548,
+      "sections": [
+        {
+          "file": "001.mp3",
+          "title": "Book 1, Chapter 1: The Eve of the War",
+          "seconds": 939.91,
+          "bytes": 2820156
+        },
+        {
+          "file": "002.mp3",
+          "title": "Book 1, Chapter 2: The Falling Star",
+          "seconds": 566.97,
+          "bytes": 1701382
+        },
+        {
+          "file": "003.mp3",
+          "title": "Book 1, Chapter 3: On Horsell Common",
+          "seconds": 416.92,
+          "bytes": 1251241
+        },
+        {
+          "file": "004.mp3",
+          "title": "Book 1, Chapter 4: The Cylinder Opens",
+          "seconds": 479.06,
+          "bytes": 1437600
+        },
+        {
+          "file": "005.mp3",
+          "title": "Book 1, Chapter 5: The Heat-Ray",
+          "seconds": 615.55,
+          "bytes": 1847063
+        },
+        {
+          "file": "006.mp3",
+          "title": "Book 1, Chapter 6: The Heat-Ray in the Chobham Road",
+          "seconds": 356.87,
+          "bytes": 1071090
+        },
+        {
+          "file": "007.mp3",
+          "title": "Book 1, Chapter 7: How I Reached Home",
+          "seconds": 533.27,
+          "bytes": 1600290
+        },
+        {
+          "file": "008.mp3",
+          "title": "Book 1, Chapter 8: Friday Night",
+          "seconds": 413.89,
+          "bytes": 1242145
+        },
+        {
+          "file": "009.mp3",
+          "title": "Book 1, Chapter 9: The Fighting Begins",
+          "seconds": 785.3,
+          "bytes": 2356379
+        },
+        {
+          "file": "010.mp3",
+          "title": "Book 1, Chapter 10: In the Storm",
+          "seconds": 850.67,
+          "bytes": 2552450
+        },
+        {
+          "file": "011.mp3",
+          "title": "Book 1, Chapter 11: At the Window",
+          "seconds": 768.77,
+          "bytes": 2306769
+        },
+        {
+          "file": "012.mp3",
+          "title": "Book 1, Chapter 12: What I Saw of the Destruction of Weybridge and Shepperton",
+          "seconds": 1415.22,
+          "bytes": 4246170
+        },
+        {
+          "file": "013.mp3",
+          "title": "Book 1, Chapter 13: How I Fell in with the Curate",
+          "seconds": 752.41,
+          "bytes": 2257727
+        },
+        {
+          "file": "014.mp3",
+          "title": "Book 1, Chapter 14: In London",
+          "seconds": 1445.18,
+          "bytes": 4336009
+        },
+        {
+          "file": "015.mp3",
+          "title": "Book 1, Chapter 15: What Had Happened in Surrey",
+          "seconds": 1155.47,
+          "bytes": 3466855
+        },
+        {
+          "file": "016.mp3",
+          "title": "Book 1, Chapter 16: The Exodus from London",
+          "seconds": 1694.23,
+          "bytes": 5083176
+        },
+        {
+          "file": "017.mp3",
+          "title": "Book 1, Chapter 17: The “Thunder Child”",
+          "seconds": 1333.48,
+          "bytes": 4000962
+        },
+        {
+          "file": "018.mp3",
+          "title": "Book 2, Chapter 1: Under Foot",
+          "seconds": 1013.25,
+          "bytes": 3040205
+        },
+        {
+          "file": "019.mp3",
+          "title": "Book 2, Chapter 2: What We Saw from the Ruined House",
+          "seconds": 1329.45,
+          "bytes": 3988786
+        },
+        {
+          "file": "020.mp3",
+          "title": "Book 2, Chapter 3: The Days of Imprisonment",
+          "seconds": 765.28,
+          "bytes": 2296278
+        },
+        {
+          "file": "021.mp3",
+          "title": "Book 2, Chapter 4: The Death of the Curate",
+          "seconds": 658.62,
+          "bytes": 1976303
+        },
+        {
+          "file": "022.mp3",
+          "title": "Book 2, Chapter 5: The Stillness",
+          "seconds": 409.16,
+          "bytes": 1227963
+        },
+        {
+          "file": "023.mp3",
+          "title": "Book 2, Chapter 6: The Work of Fifteen Days",
+          "seconds": 516.68,
+          "bytes": 1550534
+        },
+        {
+          "file": "024.mp3",
+          "title": "Book 2, Chapter 7: The Man on Putney Hill",
+          "seconds": 2052.02,
+          "bytes": 6156494
+        },
+        {
+          "file": "025.mp3",
+          "title": "Book 2, Chapter 8: Dead London",
+          "seconds": 1227.0,
+          "bytes": 3681486
+        },
+        {
+          "file": "026.mp3",
+          "title": "Book 2, Chapter 9: Wreckage",
+          "seconds": 712.37,
+          "bytes": 2137568
+        },
+        {
+          "file": "027.mp3",
+          "title": "Book 2, Chapter 10: The Epilogue",
+          "seconds": 539.35,
+          "bytes": 1618467
+        }
+      ]
+    },
+    {
+      "id": "dr-jekyll-and-mr-hyde",
+      "title": "Strange Case of Dr Jekyll and Mr Hyde",
+      "author": "Robert Louis Stevenson",
+      "reader": "Kristin Hughes",
+      "librivox": "https://librivox.org/the-strange-case-of-dr-jekyll-and-mr-hyde-by-robert-louis-stevenson-2/",
+      "archive": "jekyll_and_hyde_klh_0904_librivox",
+      "seconds": 10192.83,
+      "bytes": 30582919,
+      "sections": [
+        {
+          "file": "001.mp3",
+          "title": "Story of the Door",
+          "seconds": 855.18,
+          "bytes": 2565991
+        },
+        {
+          "file": "002.mp3",
+          "title": "Search for Mr. Hyde",
+          "seconds": 1158.34,
+          "bytes": 3475446
+        },
+        {
+          "file": "003.mp3",
+          "title": "Dr. Jekyll Was Quite at Ease",
+          "seconds": 335.06,
+          "bytes": 1005630
+        },
+        {
+          "file": "004.mp3",
+          "title": "The Carew Murder Case",
+          "seconds": 641.56,
+          "bytes": 1925107
+        },
+        {
+          "file": "005.mp3",
+          "title": "Incident of the Letter",
+          "seconds": 643.05,
+          "bytes": 1929575
+        },
+        {
+          "file": "006.mp3",
+          "title": "Incident of Dr. Lanyon",
+          "seconds": 597.72,
+          "bytes": 1793607
+        },
+        {
+          "file": "007.mp3",
+          "title": "Incident at the Window",
+          "seconds": 245.88,
+          "bytes": 738078
+        },
+        {
+          "file": "008.mp3",
+          "title": "The Last Night",
+          "seconds": 1786.21,
+          "bytes": 5359079
+        },
+        {
+          "file": "009.mp3",
+          "title": "Dr. Lanyon’s Narrative",
+          "seconds": 1123.05,
+          "bytes": 3369600
+        },
+        {
+          "file": "010.mp3",
+          "title": "Henry Jekyll’s Full Statement of the Case",
+          "seconds": 2806.78,
+          "bytes": 8420806
+        }
+      ]
+    },
+    {
+      "id": "a-christmas-carol",
+      "title": "A Christmas Carol",
+      "author": "Charles Dickens",
+      "reader": "Glen Hallstrom",
+      "librivox": "https://librivox.org/a-christmas-carol-by-charles-dickens-2/",
+      "archive": "christmascarol_librivox",
+      "seconds": 9827.19,
+      "bytes": 29483678,
+      "sections": [
+        {
+          "file": "001.mp3",
+          "title": "Stave One: Marley’s Ghost",
+          "seconds": 2315.23,
+          "bytes": 6946135
+        },
+        {
+          "file": "002.mp3",
+          "title": "Stave Two: The First of the Three Spirits",
+          "seconds": 2112.52,
+          "bytes": 6337992
+        },
+        {
+          "file": "003.mp3",
+          "title": "Stave Three: The Second of the Three Spirits",
+          "seconds": 2762.61,
+          "bytes": 8288245
+        },
+        {
+          "file": "004.mp3",
+          "title": "Stave Four: The Last of the Spirits",
+          "seconds": 1882.1,
+          "bytes": 5646708
+        },
+        {
+          "file": "005.mp3",
+          "title": "Stave Five: The End of It",
+          "seconds": 754.73,
+          "bytes": 2264598
+        }
+      ]
+    },
+    {
+      "id": "the-call-of-the-wild",
+      "title": "The Call of the Wild",
+      "author": "Jack London",
+      "reader": "Mark F. Smith",
+      "librivox": "https://librivox.org/the-call-of-the-wild-by-jack-london-3/",
+      "archive": "call_ofthe_wild_1010_librivox",
+      "seconds": 12259.0,
+      "bytes": 36780023,
+      "sections": [
+        {
+          "file": "001.mp3",
+          "title": "Chapter 1: Into the Primitive",
+          "seconds": 1439.4,
+          "bytes": 4318610
+        },
+        {
+          "file": "002.mp3",
+          "title": "Chapter 2: The Law of Club and Fang",
+          "seconds": 1271.09,
+          "bytes": 3813696
+        },
+        {
+          "file": "003.mp3",
+          "title": "Chapter 3: The Dominant Primordial Beast",
+          "seconds": 1989.98,
+          "bytes": 5970370
+        },
+        {
+          "file": "004.mp3",
+          "title": "Chapter 4: Who Has Won to Mastership",
+          "seconds": 1229.11,
+          "bytes": 3687760
+        },
+        {
+          "file": "005.mp3",
+          "title": "Chapter 5: The Toil of Trace and Trail",
+          "seconds": 2105.72,
+          "bytes": 6317614
+        },
+        {
+          "file": "006.mp3",
+          "title": "Chapter 6: For the Love of a Man",
+          "seconds": 1837.3,
+          "bytes": 5512305
+        },
+        {
+          "file": "007.mp3",
+          "title": "Chapter 7: The Sounding of the Call",
+          "seconds": 2386.4,
+          "bytes": 7159668
+        }
+      ]
+    }
+  ]
+}
